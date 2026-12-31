@@ -1,0 +1,2 @@
+{{- $url := printf "https://github.com/%s/%s" site.Params.githubOwner (.Get 0) -}}
+<a href="{{ $url }}">{{ $url }}</a>{{- "" -}}
