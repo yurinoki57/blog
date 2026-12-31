@@ -1,5 +1,5 @@
 baseURL = 'https://yurinoki57.github.io/blog/'
-languageCode = 'ja'
+locale = 'ja'
 defaultContentLanguage = 'ja'
 title = '耳順'
 theme = 'PaperMod'
